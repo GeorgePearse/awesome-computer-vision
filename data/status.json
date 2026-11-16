@@ -2,229 +2,229 @@
   "repos": {
     "cvat-ai/cvat": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.842722Z",
+      "last_success": "2026-11-16T14:19:53.096124Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "HumanSignal/label-studio": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.842979Z",
+      "last_success": "2026-11-16T14:19:53.096297Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "wkentaro/labelme": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843094Z",
+      "last_success": "2026-11-16T14:19:53.096369Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "HumanSignal/labelImg": {
       "state": "archived",
-      "last_success": "2026-11-09T14:43:14.843218Z",
+      "last_success": "2026-11-16T14:19:53.096418Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "facebookresearch/dino": {
       "state": "archived",
-      "last_success": "2026-11-09T14:43:14.843338Z",
+      "last_success": "2026-11-16T14:19:53.096492Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "facebookresearch/dinov2": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843484Z",
+      "last_success": "2026-11-16T14:19:53.096539Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "lightly-ai/lightly": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843607Z",
+      "last_success": "2026-11-16T14:19:53.096585Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "openai/CLIP": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843685Z",
+      "last_success": "2026-11-16T14:19:53.096631Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "salesforce/BLIP": {
       "state": "archived",
-      "last_success": "2026-11-09T14:43:14.843748Z",
+      "last_success": "2026-11-16T14:19:53.096678Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "haotian-liu/LLaVA": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843842Z",
+      "last_success": "2026-11-16T14:19:53.096723Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "THUDM/CogVLM": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.843975Z",
+      "last_success": "2026-11-16T14:19:53.096768Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "facebookresearch/segment-anything": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844202Z",
+      "last_success": "2026-11-16T14:19:53.096873Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "facebookresearch/detectron2": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844317Z",
+      "last_success": "2026-11-16T14:19:53.096917Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "IDEA-Research/Grounded-Segment-Anything": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844436Z",
+      "last_success": "2026-11-16T14:19:53.096961Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "ultralytics/ultralytics": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844785Z",
+      "last_success": "2026-11-16T14:19:53.097094Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "open-mmlab/mmdetection": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844918Z",
+      "last_success": "2026-11-16T14:19:53.097139Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "WongKinYiu/yolov7": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844977Z",
+      "last_success": "2026-11-16T14:19:53.097183Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "PaddlePaddle/PaddleDetection": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845054Z",
+      "last_success": "2026-11-16T14:19:53.097226Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "huggingface/pytorch-image-models": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845171Z",
+      "last_success": "2026-11-16T14:19:53.097313Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "open-mmlab/mmpretrain": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845228Z",
+      "last_success": "2026-11-16T14:19:53.097358Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "open-mmlab/mmpose": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845285Z",
+      "last_success": "2026-11-16T14:19:53.097402Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "CMU-Perceptual-Computing-Lab/openpose": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845343Z",
+      "last_success": "2026-11-16T14:19:53.097447Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "ViTAE-Transformer/ViTPose": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845400Z",
+      "last_success": "2026-11-16T14:19:53.097505Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "deepinsight/insightface": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845456Z",
+      "last_success": "2026-11-16T14:19:53.097550Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "1adrianb/face-alignment": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845513Z",
+      "last_success": "2026-11-16T14:19:53.097594Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "google/mediapipe": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845570Z",
+      "last_success": "2026-11-16T14:19:53.097641Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "nerfstudio-project/nerfstudio": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845629Z",
+      "last_success": "2026-11-16T14:19:53.097690Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "bmild/nerf": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845685Z",
+      "last_success": "2026-11-16T14:19:53.097735Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "google-research/multinerf": {
       "state": "archived",
-      "last_success": "2026-11-09T14:43:14.845742Z",
+      "last_success": "2026-11-16T14:19:53.097782Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "NVlabs/instant-ngp": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845844Z",
+      "last_success": "2026-11-16T14:19:53.097827Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "InterDigitalInc/CompressAI": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845971Z",
+      "last_success": "2026-11-16T14:19:53.097873Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "kornia/kornia": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.846052Z",
+      "last_success": "2026-11-16T14:19:53.097920Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "albumentations-team/albumentations": {
       "state": "archived",
-      "last_success": "2026-11-09T14:43:14.846112Z",
+      "last_success": "2026-11-16T14:19:53.097968Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "pytorch/vision": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.846170Z",
+      "last_success": "2026-11-16T14:19:53.098014Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "triton-inference-server/server": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.846229Z",
+      "last_success": "2026-11-16T14:19:53.098061Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "huggingface/candle": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.846287Z",
+      "last_success": "2026-11-16T14:19:53.098106Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "OpenGVLab/InternVL": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.844082Z",
+      "last_success": "2026-11-16T14:19:53.096821Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "roboflow/rf-detr": {
       "state": "active",
-      "last_success": "2026-11-09T14:43:14.845110Z",
+      "last_success": "2026-11-16T14:19:53.097269Z",
       "consecutive_failures": 0,
       "last_error": null
     }

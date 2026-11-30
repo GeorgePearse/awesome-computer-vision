@@ -14486,6 +14486,277 @@
           "url": "https://github.com/huggingface/candle"
         }
       }
+    },
+    {
+      "date": "2026-11-30T17:49:59.918854Z",
+      "repos": {
+        "cvat-ai/cvat": {
+          "stars": 17234,
+          "last_commit": "2026-11-30T12:19:07Z",
+          "fetched_at": "2026-11-30T17:49:56.213287Z",
+          "archived": false,
+          "url": "https://github.com/cvat-ai/cvat"
+        },
+        "HumanSignal/label-studio": {
+          "stars": 28794,
+          "last_commit": "2026-11-30T16:11:37Z",
+          "fetched_at": "2026-11-30T17:49:56.248447Z",
+          "archived": false,
+          "url": "https://github.com/HumanSignal/label-studio"
+        },
+        "wkentaro/labelme": {
+          "stars": 16348,
+          "last_commit": "2026-11-30T11:51:00Z",
+          "fetched_at": "2026-11-30T17:49:56.153963Z",
+          "archived": false,
+          "url": "https://github.com/wkentaro/labelme"
+        },
+        "HumanSignal/labelImg": {
+          "stars": 25015,
+          "last_commit": "2024-06-07T20:24:32Z",
+          "fetched_at": "2026-11-30T17:49:56.178861Z",
+          "archived": true,
+          "url": "https://github.com/HumanSignal/labelImg"
+        },
+        "facebookresearch/dino": {
+          "stars": 7605,
+          "last_commit": "2024-07-03T16:21:59Z",
+          "fetched_at": "2026-11-30T17:49:56.201915Z",
+          "archived": true,
+          "url": "https://github.com/facebookresearch/dino"
+        },
+        "facebookresearch/dinov2": {
+          "stars": 13577,
+          "last_commit": "2026-11-05T05:17:45Z",
+          "fetched_at": "2026-11-30T17:49:56.732575Z",
+          "archived": false,
+          "url": "https://github.com/facebookresearch/dinov2"
+        },
+        "lightly-ai/lightly": {
+          "stars": 3838,
+          "last_commit": "2026-11-25T20:52:23Z",
+          "fetched_at": "2026-11-30T17:49:56.659551Z",
+          "archived": false,
+          "url": "https://github.com/lightly-ai/lightly"
+        },
+        "openai/CLIP": {
+          "stars": 34682,
+          "last_commit": "2026-03-25T18:46:40Z",
+          "fetched_at": "2026-11-30T17:49:56.653645Z",
+          "archived": false,
+          "url": "https://github.com/openai/CLIP"
+        },
+        "salesforce/BLIP": {
+          "stars": 5698,
+          "last_commit": "2026-03-03T12:43:12Z",
+          "fetched_at": "2026-11-30T17:49:56.699645Z",
+          "archived": true,
+          "url": "https://github.com/salesforce/BLIP"
+        },
+        "haotian-liu/LLaVA": {
+          "stars": 25097,
+          "last_commit": "2024-08-12T09:52:38Z",
+          "fetched_at": "2026-11-30T17:49:56.679768Z",
+          "archived": false,
+          "url": "https://github.com/haotian-liu/LLaVA"
+        },
+        "THUDM/CogVLM": {
+          "stars": 6741,
+          "last_commit": "2024-05-29T10:01:33Z",
+          "fetched_at": "2026-11-30T17:49:57.326684Z",
+          "archived": false,
+          "url": "https://github.com/zai-org/CogVLM"
+        },
+        "OpenGVLab/InternVL": {
+          "stars": 10173,
+          "last_commit": "2025-09-22T01:36:48Z",
+          "fetched_at": "2026-11-30T17:49:57.168338Z",
+          "archived": false,
+          "url": "https://github.com/OpenGVLab/InternVL"
+        },
+        "facebookresearch/segment-anything": {
+          "stars": 55203,
+          "last_commit": "2024-09-18T17:46:55Z",
+          "fetched_at": "2026-11-30T17:49:57.134899Z",
+          "archived": false,
+          "url": "https://github.com/facebookresearch/segment-anything"
+        },
+        "facebookresearch/detectron2": {
+          "stars": 35015,
+          "last_commit": "2026-10-27T09:21:49Z",
+          "fetched_at": "2026-11-30T17:49:57.140985Z",
+          "archived": false,
+          "url": "https://github.com/facebookresearch/detectron2"
+        },
+        "IDEA-Research/Grounded-Segment-Anything": {
+          "stars": 17801,
+          "last_commit": "2024-09-05T06:07:32Z",
+          "fetched_at": "2026-11-30T17:49:57.176156Z",
+          "archived": false,
+          "url": "https://github.com/IDEA-Research/Grounded-Segment-Anything"
+        },
+        "open-mmlab/mmdetection": {
+          "stars": 33059,
+          "last_commit": "2024-08-21T02:01:07Z",
+          "fetched_at": "2026-11-30T17:49:57.583843Z",
+          "archived": false,
+          "url": "https://github.com/open-mmlab/mmdetection"
+        },
+        "roboflow/rf-detr": {
+          "stars": 10199,
+          "last_commit": "2026-11-30T16:32:16Z",
+          "fetched_at": "2026-11-30T17:49:58.020159Z",
+          "archived": false,
+          "url": "https://github.com/roboflow/rf-detr"
+        },
+        "ultralytics/ultralytics": {
+          "stars": 63881,
+          "last_commit": "2026-11-30T13:57:19Z",
+          "fetched_at": "2026-11-30T17:49:57.619583Z",
+          "archived": false,
+          "url": "https://github.com/ultralytics/ultralytics"
+        },
+        "WongKinYiu/yolov7": {
+          "stars": 14153,
+          "last_commit": "2024-08-19T12:57:04Z",
+          "fetched_at": "2026-11-30T17:49:57.767849Z",
+          "archived": false,
+          "url": "https://github.com/WongKinYiu/yolov7"
+        },
+        "PaddlePaddle/PaddleDetection": {
+          "stars": 14500,
+          "last_commit": "2026-05-28T07:28:31Z",
+          "fetched_at": "2026-11-30T17:49:58.035243Z",
+          "archived": false,
+          "url": "https://github.com/PaddlePaddle/PaddleDetection"
+        },
+        "huggingface/pytorch-image-models": {
+          "stars": 37317,
+          "last_commit": "2026-11-30T03:58:02Z",
+          "fetched_at": "2026-11-30T17:49:58.136907Z",
+          "archived": false,
+          "url": "https://github.com/huggingface/pytorch-image-models"
+        },
+        "open-mmlab/mmpretrain": {
+          "stars": 3865,
+          "last_commit": "2024-11-01T06:27:36Z",
+          "fetched_at": "2026-11-30T17:49:58.049240Z",
+          "archived": false,
+          "url": "https://github.com/open-mmlab/mmpretrain"
+        },
+        "open-mmlab/mmpose": {
+          "stars": 8097,
+          "last_commit": "2025-08-04T07:30:50Z",
+          "fetched_at": "2026-11-30T17:49:58.255820Z",
+          "archived": false,
+          "url": "https://github.com/open-mmlab/mmpose"
+        },
+        "CMU-Perceptual-Computing-Lab/openpose": {
+          "stars": 34622,
+          "last_commit": "2024-08-03T01:59:11Z",
+          "fetched_at": "2026-11-30T17:49:58.487916Z",
+          "archived": false,
+          "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose"
+        },
+        "ViTAE-Transformer/ViTPose": {
+          "stars": 2229,
+          "last_commit": "2025-12-25T16:25:15Z",
+          "fetched_at": "2026-11-30T17:49:58.493904Z",
+          "archived": false,
+          "url": "https://github.com/ViTAE-Transformer/ViTPose"
+        },
+        "deepinsight/insightface": {
+          "stars": 30341,
+          "last_commit": "2026-10-19T07:54:01Z",
+          "fetched_at": "2026-11-30T17:49:58.517350Z",
+          "archived": false,
+          "url": "https://github.com/deepinsight/insightface"
+        },
+        "1adrianb/face-alignment": {
+          "stars": 7550,
+          "last_commit": "2026-04-06T22:19:17Z",
+          "fetched_at": "2026-11-30T17:49:58.589619Z",
+          "archived": false,
+          "url": "https://github.com/1adrianb/face-alignment"
+        },
+        "google/mediapipe": {
+          "stars": 37957,
+          "last_commit": "2026-11-30T17:35:31Z",
+          "fetched_at": "2026-11-30T17:49:58.978104Z",
+          "archived": false,
+          "url": "https://github.com/google-ai-edge/mediapipe"
+        },
+        "nerfstudio-project/nerfstudio": {
+          "stars": 12276,
+          "last_commit": "2025-07-29T02:30:55Z",
+          "fetched_at": "2026-11-30T17:49:58.964021Z",
+          "archived": false,
+          "url": "https://github.com/nerfstudio-project/nerfstudio"
+        },
+        "bmild/nerf": {
+          "stars": 10955,
+          "last_commit": "2025-04-12T16:26:12Z",
+          "fetched_at": "2026-11-30T17:49:58.957730Z",
+          "archived": false,
+          "url": "https://github.com/bmild/nerf"
+        },
+        "google-research/multinerf": {
+          "stars": 3801,
+          "last_commit": "2023-12-08T20:14:39Z",
+          "fetched_at": "2026-11-30T17:49:59.026403Z",
+          "archived": true,
+          "url": "https://github.com/google-research/multinerf"
+        },
+        "NVlabs/instant-ngp": {
+          "stars": 17609,
+          "last_commit": "2026-02-02T12:32:34Z",
+          "fetched_at": "2026-11-30T17:49:59.087715Z",
+          "archived": false,
+          "url": "https://github.com/NVlabs/instant-ngp"
+        },
+        "InterDigitalInc/CompressAI": {
+          "stars": 1666,
+          "last_commit": "2026-10-29T06:13:27Z",
+          "fetched_at": "2026-11-30T17:49:59.477160Z",
+          "archived": false,
+          "url": "https://github.com/InterDigitalInc/CompressAI"
+        },
+        "kornia/kornia": {
+          "stars": 12481,
+          "last_commit": "2026-11-30T15:47:05Z",
+          "fetched_at": "2026-11-30T17:49:59.399281Z",
+          "archived": false,
+          "url": "https://github.com/kornia/kornia"
+        },
+        "albumentations-team/albumentations": {
+          "stars": 15295,
+          "last_commit": "2025-06-25T23:21:43Z",
+          "fetched_at": "2026-11-30T17:49:59.405777Z",
+          "archived": true,
+          "url": "https://github.com/albumentations-team/albumentations"
+        },
+        "pytorch/vision": {
+          "stars": 18042,
+          "last_commit": "2026-11-30T11:36:20Z",
+          "fetched_at": "2026-11-30T17:49:59.463034Z",
+          "archived": false,
+          "url": "https://github.com/pytorch/vision"
+        },
+        "triton-inference-server/server": {
+          "stars": 11170,
+          "last_commit": "2026-11-30T05:28:26Z",
+          "fetched_at": "2026-11-30T17:49:59.515902Z",
+          "archived": false,
+          "url": "https://github.com/triton-inference-server/server"
+        },
+        "huggingface/candle": {
+          "stars": 21457,
+          "last_commit": "2026-11-27T23:36:28Z",
+          "fetched_at": "2026-11-30T17:49:59.916216Z",
+          "archived": false,
+          "url": "https://github.com/huggingface/candle"
+        }
+      }
     }
   ]
 }
